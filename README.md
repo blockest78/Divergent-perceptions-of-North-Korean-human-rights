@@ -2,7 +2,7 @@
 
 Repository: https://github.com/blockest78/Divergent-perceptions-of-North-Korean-human-rights  
 Contact: jsh010219@ajou.ac.kr 
-Licence: [see "Licence" below]
+Licence: code MIT; derived data CC BY-NC 4.0; source texts under their original terms (see "Licence")
 
 The study compares how four institutions report on human rights in North Korea, 2003-2022: the
 U.S. State Department, the U.K. Foreign Office, Amnesty International and Freedom House. It
@@ -288,10 +288,13 @@ sentence does not name the state) and adds
 
 ## Licence
 
-[Choose and state the licences, for example MIT for `code/` and CC BY 4.0 for the derived data in
-`data/sentiment`, `output`, `figures` and `lexicon_coding`.] The source texts in
-`data/original_data` keep their original terms (see "Source texts"); in particular the Amnesty
-International texts remain under CC BY-NC-ND 4.0. Note that `data/sentiment` and `output` contain
-the text of individual sentences from the reports, which remain subject to those terms; if a
-permissive licence such as CC BY 4.0 is chosen for the derived data, add "excluding quoted report
-text" or apply CC BY-NC 4.0 to those files.
+- **Code** (`code/*.py`): MIT License; see `LICENSE`.
+- **Derived data** (`data/sentiment`, `output`, `figures`, `lexicon_coding`, `supplementary`, and the
+  lexicon files `code/mwe_inventory.csv` and `code/domain_lexicon.csv`): Creative Commons
+  Attribution-NonCommercial 4.0 International (CC BY-NC 4.0,
+  https://creativecommons.org/licenses/by-nc/4.0/); see `LICENSE-DATA.md`. Sentences quoted from
+  the reports inside these files (the `sentence` columns and the concordance lines) remain subject
+  to the terms of the issuing institutions, including CC BY-NC-ND 4.0 for Amnesty International
+  text, and may not be adapted where those terms forbid it.
+- **Source texts** (`data/original_data`): not covered by either licence; they keep the terms set
+  out in "Source texts".
