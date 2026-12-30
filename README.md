@@ -184,13 +184,21 @@ domain". Fifty-two were rated zero; the thirty non-zero items are:
     -1.5   rubber stamp, cult, repatriated
     -1.0   furtively
 
-A large language model (Claude, Anthropic) was used to assist with the corpus pipeline, the
-extraction of concordance evidence and the first pass of valence assignment for the domain layer.
-Every value was reviewed and confirmed by an author, who takes responsibility for the final lexicon
-and for all results reported in the article. Because the two passes were not independent, the
-`Coder B` column is empty and no inter-coder reliability coefficient is reported; the workbook in
-`lexicon_coding/` is provided so that two independent raters can re-rate the candidates. The
-lexicon was frozen before any score was computed.
+**AI use.** Claude (Anthropic; Claude Opus 5.5) was used for three tasks, in line with Sage's policy
+on AI use: (1) the first-pass classification and coding of research data, i.e. a first-pass valence
+rating for each of the 82 candidate items and the extraction of the concordance lines used as
+evidence; (2) generating and substantially modifying the Python code in `code/`; and (3) generating
+tables and data visualisations (`figures/` and `supplementary/`). The tool supplied draft codings,
+draft code and draft tables and figures; it did not determine the analytical design, the final
+lexicon or the interpretation of the results. An author examined the first-pass refined files (the
+plain-text report files and the first-pass coding sheet) item by item against the concordance
+evidence and confirmed or corrected each of the 82 ratings before the lexicon was frozen; the code was
+read, run and tested by the authors, and a complete rerun from the raw texts reproduces every value
+reported in the article; every value in the tables and figures was checked against the output files.
+Because the first-pass ratings and the author review were not independent codings, the `Coder B`
+column is empty and no inter-coder reliability coefficient is reported; the workbook in
+`lexicon_coding/` is provided so that two independent raters can re-rate the candidates. The lexicon
+was frozen before any score was computed.
 
 ### Keyness
 
