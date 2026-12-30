@@ -504,6 +504,13 @@ def figure_one(annual, path):
     plt.close(fig)
 
 
+def shared_legend_below(fig, axis):
+    # one legend under both panels, laid out as in Figure 1
+    handles, labels = axis.get_legend_handles_labels()
+    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 0.0), frameon=False,
+               fontsize=8, ncol=4, columnspacing=1.6, handlelength=2.4)
+
+
 def figure_two(annual, path):
     wide = annual.pivot(index="year", columns="source_code", values="mean_score")
     negative = annual.pivot(index="year", columns="source_code", values="negative")
@@ -524,9 +531,9 @@ def figure_two(annual, path):
     for axis in axes:
         axis.set_xticks(years)
         axis.set_xlim(2009.8, 2013.2)
-    axes[0].legend(loc="lower right", frameon=False, fontsize=7.4)
     fig.tight_layout()
-    fig.savefig(path)
+    shared_legend_below(fig, axes[0])
+    fig.savefig(path, bbox_inches="tight", pad_inches=0.06)
     plt.close(fig)
 
 
@@ -550,9 +557,9 @@ def figure_three(annual, path):
     for axis in axes:
         axis.set_xticks(years)
     axes[0].set_xlim(2018.8, 2022.2)
-    axes[0].legend(loc="lower left", frameon=False, fontsize=7.4)
     fig.tight_layout()
-    fig.savefig(path)
+    shared_legend_below(fig, axes[0])
+    fig.savefig(path, bbox_inches="tight", pad_inches=0.06)
     plt.close(fig)
 
 
