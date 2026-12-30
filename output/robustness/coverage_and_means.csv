@@ -1,0 +1,5 @@
+﻿source_code,source,sentences_all,sentences_named,sentences_functional_only,mean_named,mean_functional_only,mean_all
+US,U.S. State Dept,7898,954,2068,-0.69,-0.343,-0.6
+UK,U.K. Foreign Off.,1052,639,81,0.044,-0.225,-0.057
+AMN,Amnesty Intl,968,346,121,-0.716,-0.575,-0.804
+FH,Freedom House,2019,688,282,-0.403,0.063,-0.187

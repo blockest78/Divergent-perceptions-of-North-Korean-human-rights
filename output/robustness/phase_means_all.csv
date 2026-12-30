@@ -1,0 +1,21 @@
+﻿source_code,phase,mean_score,negative_share
+AMN,Early (03-07),-0.86,0.661
+AMN,Middle (08-12),-0.93,0.658
+AMN,Post-COI (13-16),-0.72,0.624
+AMN,Nuclear (17-19),-0.7,0.61
+AMN,COVID (20-22),-0.79,0.65
+FH,Early (03-07),-0.43,0.521
+FH,Middle (08-12),-0.25,0.464
+FH,Post-COI (13-16),-0.12,0.404
+FH,Nuclear (17-19),0.06,0.332
+FH,COVID (20-22),-0.18,0.426
+UK,Early (03-07),-0.18,0.459
+UK,Middle (08-12),-0.08,0.393
+UK,Post-COI (13-16),0.2,0.303
+UK,Nuclear (17-19),-0.12,0.398
+UK,COVID (20-22),-0.11,0.459
+US,Early (03-07),-0.42,0.494
+US,Middle (08-12),-0.53,0.546
+US,Post-COI (13-16),-0.59,0.572
+US,Nuclear (17-19),-0.71,0.615
+US,COVID (20-22),-0.83,0.658
