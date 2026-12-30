@@ -1,5 +1,6 @@
 # Divergent perceptions of North Korean human rights: Data, code and output
 
+Repository: https://github.com/blockest78/Divergent-perceptions-of-North-Korean-human-rights  
 Contact: jsh010219@ajou.ac.kr 
 Licence: [see "Licence" below]
 
