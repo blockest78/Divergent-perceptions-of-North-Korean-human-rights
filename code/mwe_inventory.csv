@@ -1,0 +1,76 @@
+category,phrase,rule
+A,un special rapporteur,referring expression fixed at zero
+A,special rapporteur,referring expression fixed at zero
+A,united nations,referring expression fixed at zero
+A,united states,referring expression fixed at zero
+A,un security council,referring expression fixed at zero
+A,security council,referring expression fixed at zero
+A,un general assembly,referring expression fixed at zero
+A,general assembly,referring expression fixed at zero
+A,un human rights council,referring expression fixed at zero
+A,human rights council,referring expression fixed at zero
+A,commission of inquiry,referring expression fixed at zero
+A,supreme people s assembly,referring expression fixed at zero
+A,supreme people,referring expression fixed at zero
+A,korean workers party,referring expression fixed at zero
+A,workers party,referring expression fixed at zero
+A,national defense commission,referring expression fixed at zero
+A,state affairs commission,referring expression fixed at zero
+A,human rights watch,referring expression fixed at zero
+A,amnesty international,referring expression fixed at zero
+A,freedom house,referring expression fixed at zero
+A,freedom in the world,referring expression fixed at zero
+A,korean war,referring expression fixed at zero
+A,cold war,referring expression fixed at zero
+A,white paper,referring expression fixed at zero
+A,special administrative,referring expression fixed at zero
+A,special economic zone,referring expression fixed at zero
+A,demilitarized zone,referring expression fixed at zero
+A,kaesong industrial complex,referring expression fixed at zero
+A,world food programme,referring expression fixed at zero
+A,world food program,referring expression fixed at zero
+A,food and agriculture organization,referring expression fixed at zero
+A,universal periodic review,referring expression fixed at zero
+A,special procedures,referring expression fixed at zero
+A,good offices,referring expression fixed at zero
+B,death penalty,single concept scored once via strongest component
+B,death sentence,single concept scored once via strongest component
+B,death sentences,single concept scored once via strongest component
+B,cruel and degrading,single concept scored once via strongest component
+B,cruel inhuman and degrading,single concept scored once via strongest component
+B,arbitrary detention,single concept scored once via strongest component
+B,arbitrary arrest,single concept scored once via strongest component
+C,forced labor,domain compound scored via strongest component
+C,forced labour,domain compound scored via strongest component
+C,forced abortion,domain compound scored via strongest component
+C,forced abortions,domain compound scored via strongest component
+C,forced repatriation,domain compound scored via strongest component
+C,prison camp,domain compound scored via strongest component
+C,prison camps,domain compound scored via strongest component
+C,labor camp,domain compound scored via strongest component
+C,labour camp,domain compound scored via strongest component
+C,political prisoner,domain compound scored via strongest component
+C,political prisoners,domain compound scored via strongest component
+C,detention center,domain compound scored via strongest component
+C,detention centre,domain compound scored via strongest component
+C,detention centers,domain compound scored via strongest component
+C,detention centres,domain compound scored via strongest component
+C,re education camp,domain compound scored via strongest component
+C,reeducation camp,domain compound scored via strongest component
+C,public execution,domain compound scored via strongest component
+C,public executions,domain compound scored via strongest component
+C,food shortage,domain compound scored via strongest component
+C,food shortages,domain compound scored via strongest component
+C,state security,domain compound scored via strongest component
+C,rubber stamp,domain compound scored via strongest component
+C,human rights violation,domain compound scored via strongest component
+C,human rights violations,domain compound scored via strongest component
+C,human rights abuse,domain compound scored via strongest component
+C,human rights abuses,domain compound scored via strongest component
+C,human rights defender,domain compound scored via strongest component
+C,human rights defenders,domain compound scored via strongest component
+C,freedom of movement,domain compound scored via strongest component
+C,freedom of expression,domain compound scored via strongest component
+C,freedom of religion,domain compound scored via strongest component
+C,prisoner of conscience,domain compound scored via strongest component
+C,prisoners of conscience,domain compound scored via strongest component

@@ -1,0 +1,83 @@
+﻿item,Coder A,Coder B,final_valence,note
+forced labor,-2.5,,-2.5,
+forced labour,-2.5,,-2.5,
+forced abortions,-3.5,,-3.5,
+prison camp,-2.5,,-2.5,
+prison camps,-2.5,,-2.5,
+political prisoners,-2.5,,-2.5,
+detention centers,-2.0,,-2.0,
+public execution,-3.5,,-3.5,
+public executions,-3.5,,-3.5,
+food shortages,-2.0,,-2.0,
+state security,0,,0,Ministry of State Security / State Security Agency: institution name
+rubber stamp,-1.5,,-1.5,evaluative idiom applied to the Supreme People's Assembly
+human rights violations,-3.0,,-3.0,
+human rights abuses,-3.0,,-3.0,
+human rights defenders,0,,0,"section label and category term, not an evaluation"
+freedom of movement,0,,0,the right under discussion; polarity comes from the surrounding negation
+freedom of expression,0,,0,as above
+freedom of religion,0,,0,as above
+sexual,0,,0,modifier of violence/assault/harassment; the head noun carries the polarity
+imprisonment,-2.5,,-2.5,
+regulations,0,,0,
+issues,0,,0,
+although,0,,0,
+wage,0,,0,
+field,0,,0,
+effect,0,,0,
+close,0,,0,
+conditions,0,,0,"neutral noun; brutal, harsh carry the polarity"
+objections,0,,0,
+civilians,0,,0,
+control,0,,0,"neutral noun; tight, centralized carry the polarity"
+covering,0,,0,
+treatment,0,,0,
+development,0,,0,
+faced,0,,0,
+labor,0,,0,"neutral in labor law, labor issues; forced labor is bundled separately"
+execution,-3.5,,-3.5,
+provided,0,,0,
+constitution,0,,0,
+projects,0,,0,
+wages,0,,0,
+governments,0,,0,
+exchange,0,,0,
+goods,0,,0,
+assess,0,,0,
+extrajudicial,-2.5,,-2.5,
+token,0,,0,
+annual,0,,0,
+subject,0,,0,
+repatriation,-2.0,,-2.0,denotes forced return to punishment throughout this corpus
+sanctioned,0,,0,
+controlled,0,,0,
+presence,0,,0,
+furtively,-1.0,,-1.0,marks religious practice concealed under threat of punishment
+informal,0,,0,
+documented,0,,0,
+cult,-1.5,,-1.5,personality cult
+guests,0,,0,
+directly,0,,0,
+alleged,0,,0,
+minimum,0,,0,
+representatives,0,,0,
+social,0,,0,
+area,0,,0,
+educational,0,,0,
+forcibly,-2.5,,-2.5,
+monthly,0,,0,
+returned,0,,0,neutral verb; forcibly carries the polarity
+repatriated,-1.5,,-1.5,"as above, weaker because it also occurs in neutral administrative frames"
+service,0,,0,
+activity,0,,0,
+confirm,0,,0,
+database,0,,0,part of the NGO name Database Center for North Korean Human Rights
+kwanliso,-3.0,,-3.0,
+kyohwaso,-3.0,,-3.0,
+songbun,-2.0,,-2.0,"the ascribed loyalty classification governing access to food, work and education"
+refoulement,-3.0,,-3.0,"always in non-refoulement, naming the prohibition being breached"
+indoctrination,-2.5,,-2.5,
+surveillance,-2.0,,-2.0,
+malnutrition,-2.5,,-2.5,
+trafficking,-3.0,,-3.0,
+executions,-3.5,,-3.5,

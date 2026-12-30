@@ -1,0 +1,535 @@
+﻿expression,source,rank,collocate,observed,corpus_frequency,log_likelihood
+DPRK,U.S. State Dept,1,abducted,33,48,202.83
+DPRK,U.S. State Dept,2,war,24,44,130.59
+DPRK,U.S. State Dept,3,kidnapped,15,31,76.7
+DPRK,U.S. State Dept,4,authorities,37,343,70.67
+DPRK,U.S. State Dept,5,visiting,13,35,57.83
+DPRK,U.S. State Dept,6,end,15,58,54.37
+DPRK,U.S. State Dept,7,remained,20,138,49.01
+DPRK,U.S. State Dept,8,special,24,210,48.3
+DPRK,U.S. State Dept,9,entities,8,13,46.35
+DPRK,U.S. State Dept,10,bilateral,9,19,45.52
+DPRK,U.S. State Dept,11,border,31,373,45.49
+DPRK,U.S. State Dept,12,civilians,10,31,41.17
+DPRK,U.S. State Dept,13,human,40,641,41.0
+DPRK,U.S. State Dept,14,rok,20,175,40.25
+DPRK,U.S. State Dept,15,boasting,5,5,39.68
+DPRK,U.S. State Dept,16,mentality,5,5,39.68
+DPRK,U.S. State Dept,17,deny,11,44,39.07
+DPRK,U.S. State Dept,18,agreed,7,14,36.41
+DPRK,U.S. State Dept,19,sound,5,6,34.31
+DPRK,U.S. State Dept,20,vitit,5,6,34.31
+DPRK,U.S. State Dept,21,agents,10,43,33.98
+DPRK,U.S. State Dept,22,despite,10,43,33.98
+DPRK,U.S. State Dept,23,detained,15,119,32.85
+DPRK,U.S. State Dept,24,marzuki,4,4,31.74
+DPRK,U.S. State Dept,25,darusman,4,4,31.74
+DPRK,U.S. State Dept,26,found,13,91,31.5
+DPRK,U.S. State Dept,27,signals,5,8,29.21
+DPRK,U.S. State Dept,28,muntarbhorn,5,8,29.21
+DPRK,U.S. State Dept,29,near,9,43,28.6
+DPRK,U.S. State Dept,30,visited,8,37,25.96
+DPRK,U.S. State Dept,31,helping,4,6,24.18
+DPRK,U.S. State Dept,32,allow,10,71,23.96
+DPRK,U.S. State Dept,33,strengthened,3,3,23.81
+DPRK,U.S. State Dept,34,erected,3,3,23.81
+DPRK,U.S. State Dept,35,central,11,91,23.25
+DPRK,U.S. State Dept,36,zone,8,45,22.78
+DPRK,U.S. State Dept,37,cellular,6,22,22.44
+DPRK,U.S. State Dept,38,reopen,4,7,22.3
+DPRK,U.S. State Dept,39,jammed,4,7,22.3
+DPRK,U.S. State Dept,40,changes,8,47,22.09
+DPRK,U.S. State Dept,41,china,21,335,21.66
+DPRK,U.S. State Dept,42,covering,5,15,20.97
+DPRK,U.S. State Dept,43,situation,10,87,20.23
+DPRK,U.S. State Dept,44,estimated,13,151,19.83
+DPRK,U.S. State Dept,45,regulations,7,41,19.37
+DPRK,U.S. State Dept,46,negotiations,3,4,19.35
+DPRK,U.S. State Dept,47,founding,3,4,19.35
+DPRK,U.S. State Dept,48,directly,7,42,19.04
+DPRK,U.S. State Dept,49,representatives,8,63,17.63
+DPRK,U.S. State Dept,50,defined,4,11,17.59
+DPRK,U.S. State Dept,51,block,4,12,16.77
+DPRK,U.S. State Dept,52,close,5,23,16.28
+DPRK,U.S. State Dept,53,nationals,7,52,16.18
+DPRK,U.S. State Dept,54,barbed,3,6,15.6
+DPRK,U.S. State Dept,55,talks,3,7,14.4
+DPRK,U.S. State Dept,56,salaries,5,28,14.28
+DPRK,U.S. State Dept,57,bodies,5,29,13.93
+DPRK,U.S. State Dept,58,established,6,46,13.52
+DPRK,U.S. State Dept,59,japan,5,35,12.12
+DPRK,U.S. State Dept,60,unification,6,53,11.97
+DPRK,U.S. State Dept,61,back,4,21,11.94
+DPRK,U.S. State Dept,62,similar,4,21,11.94
+DPRK,U.S. State Dept,63,allowing,3,10,11.86
+DPRK,U.S. State Dept,64,began,4,22,11.57
+DPRK,U.S. State Dept,65,laborers,7,77,11.31
+DPRK,U.S. State Dept,66,forcible,3,11,11.22
+DPRK,U.S. State Dept,67,noted,12,205,11.2
+DPRK,U.S. State Dept,68,took,6,59,10.84
+DPRK,U.K. Foreign Off.,1,government,70,128,81.66
+DPRK,U.K. Foreign Off.,2,authorities,42,70,57.73
+DPRK,U.K. Foreign Off.,3,situation,33,65,33.47
+DPRK,U.K. Foreign Off.,4,meetings,12,14,29.43
+DPRK,U.K. Foreign Off.,5,responsibility,7,7,23.38
+DPRK,U.K. Foreign Off.,6,position,7,7,23.38
+DPRK,U.K. Foreign Off.,7,urged,8,9,20.86
+DPRK,U.K. Foreign Off.,8,repeatedly,8,9,20.86
+DPRK,U.K. Foreign Off.,9,officials,25,55,20.22
+DPRK,U.K. Foreign Off.,10,deny,10,14,18.31
+DPRK,U.K. Foreign Off.,11,invoked,5,5,16.7
+DPRK,U.K. Foreign Off.,12,acknowledge,5,5,16.7
+DPRK,U.K. Foreign Off.,13,fora,10,15,16.39
+DPRK,U.K. Foreign Off.,14,pressed,7,9,14.68
+DPRK,U.K. Foreign Off.,15,refused,7,9,14.68
+DPRK,U.K. Foreign Off.,16,continued,23,57,14.11
+DPRK,U.K. Foreign Off.,17,recalled,4,4,13.36
+DPRK,U.K. Foreign Off.,18,defined,4,4,13.36
+DPRK,U.K. Foreign Off.,19,london,11,20,12.97
+DPRK,U.K. Foreign Off.,20,engage,15,32,12.95
+DPRK,U.K. Foreign Off.,21,constitution,12,24,11.81
+DPRK,U.K. Foreign Off.,22,challenge,5,6,11.71
+DPRK,U.K. Foreign Off.,23,unless,5,6,11.71
+DPRK,U.K. Foreign Off.,24,refusal,5,6,11.71
+DPRK,Freedom House,1,condemned,8,13,51.94
+DPRK,Freedom House,2,instructed,5,5,43.2
+DPRK,Freedom House,3,tested,5,6,37.82
+DPRK,Freedom House,4,recognized,8,26,37.51
+DPRK,Freedom House,5,decade,4,4,34.56
+DPRK,Freedom House,6,violations,8,31,34.34
+DPRK,Freedom House,7,force,6,14,32.94
+DPRK,Freedom House,8,next,4,5,29.59
+DPRK,Freedom House,9,leave,4,6,26.98
+DPRK,Freedom House,10,continues,6,22,26.49
+DPRK,Freedom House,11,withdrawn,3,3,25.92
+DPRK,Freedom House,12,severe,8,55,24.76
+DPRK,Freedom House,13,led,8,59,23.66
+DPRK,Freedom House,14,human,9,88,21.79
+DPRK,Freedom House,15,ban,4,10,21.26
+DPRK,Freedom House,16,leaving,4,10,21.26
+DPRK,Freedom House,17,death,8,69,21.25
+DPRK,Freedom House,18,range,4,11,20.33
+DPRK,Freedom House,19,long,4,12,19.5
+DPRK,Freedom House,20,withdrew,3,5,19.25
+DPRK,Freedom House,21,juche,4,14,18.08
+DPRK,Freedom House,22,eventually,3,6,17.69
+DPRK,Freedom House,23,including,9,120,16.81
+DPRK,Freedom House,24,replaced,3,7,16.47
+DPRK,Freedom House,25,translated,3,7,16.47
+DPRK,Freedom House,26,nuclear,9,125,16.18
+DPRK,Freedom House,27,following,4,18,15.87
+DPRK,Freedom House,28,weapons,6,54,15.46
+DPRK,Freedom House,29,ideology,3,12,12.67
+right(s),U.S. State Dept,1,human,629,641,3706.07
+right(s),U.S. State Dept,2,situation,72,87,359.22
+right(s),U.S. State Dept,3,committee,69,130,245.76
+right(s),U.S. State Dept,4,respect,73,187,204.82
+right(s),U.S. State Dept,5,abuses,65,167,181.94
+right(s),U.S. State Dept,6,violations,48,84,180.63
+right(s),U.S. State Dept,7,equal,54,111,180.1
+right(s),U.S. State Dept,8,status,59,150,166.56
+right(s),U.S. State Dept,9,record,27,27,164.15
+right(s),U.S. State Dept,10,interests,32,52,127.22
+right(s),U.S. State Dept,11,change,34,60,127.15
+right(s),U.S. State Dept,12,remove,20,20,121.59
+right(s),U.S. State Dept,13,exercise,20,20,121.59
+right(s),U.S. State Dept,14,organize,20,20,121.59
+right(s),U.S. State Dept,15,comment,20,21,113.65
+right(s),U.S. State Dept,16,fully,18,18,109.43
+right(s),U.S. State Dept,17,country,102,649,109.21
+right(s),U.S. State Dept,18,monitors,20,23,104.08
+right(s),U.S. State Dept,19,hypocrisy,17,17,103.36
+right(s),U.S. State Dept,20,encroachment,17,17,103.36
+right(s),U.S. State Dept,21,encroached,17,17,103.36
+right(s),U.S. State Dept,22,instruments,18,19,101.7
+right(s),U.S. State Dept,23,undermined,17,18,95.73
+right(s),U.S. State Dept,24,stop,17,18,95.73
+right(s),U.S. State Dept,25,rapporteur,35,94,94.46
+right(s),U.S. State Dept,26,citizens,79,470,92.97
+right(s),U.S. State Dept,27,monitor,24,41,91.94
+right(s),U.S. State Dept,28,section,53,229,91.7
+right(s),U.S. State Dept,29,principles,17,20,86.74
+right(s),U.S. State Dept,30,assess,21,33,85.59
+right(s),U.S. State Dept,31,reproductive,18,24,83.03
+right(s),U.S. State Dept,32,association,41,155,81.35
+right(s),U.S. State Dept,33,watch,24,54,74.66
+right(s),U.S. State Dept,34,inspect,12,12,72.96
+right(s),U.S. State Dept,35,grants,13,14,71.93
+right(s),U.S. State Dept,36,statements,17,27,68.74
+right(s),U.S. State Dept,37,bargain,20,40,68.1
+right(s),U.S. State Dept,38,confirm,17,28,66.91
+right(s),U.S. State Dept,39,criticism,17,28,66.91
+right(s),U.S. State Dept,40,bargaining,12,13,66.0
+right(s),U.S. State Dept,41,themselves,20,43,64.45
+right(s),U.S. State Dept,42,document,12,14,61.67
+right(s),U.S. State Dept,43,standards,11,12,60.09
+right(s),U.S. State Dept,44,defense,20,48,59.14
+right(s),U.S. State Dept,45,grave,23,66,58.71
+right(s),U.S. State Dept,46,compensation,17,34,57.89
+right(s),U.S. State Dept,47,spheres,9,9,54.72
+right(s),U.S. State Dept,48,treaty,9,9,54.72
+right(s),U.S. State Dept,49,conditions,58,408,53.31
+right(s),U.S. State Dept,50,petition,17,38,53.16
+right(s),U.S. State Dept,51,council,12,17,52.85
+right(s),U.S. State Dept,52,fundamental,13,21,51.91
+right(s),U.S. State Dept,53,seek,17,41,50.07
+right(s),U.S. State Dept,54,enumerated,8,8,48.64
+right(s),U.S. State Dept,55,accurate,9,10,48.31
+right(s),U.S. State Dept,56,nations,10,13,47.05
+right(s),U.S. State Dept,57,commissioner,15,34,46.4
+right(s),U.S. State Dept,58,example,18,53,44.94
+right(s),U.S. State Dept,59,join,8,9,42.46
+right(s),U.S. State Dept,60,context,9,12,41.52
+right(s),U.S. State Dept,61,strike,12,24,40.86
+right(s),U.S. State Dept,62,bodies,13,29,40.71
+right(s),U.S. State Dept,63,enjoy,10,16,40.22
+right(s),U.S. State Dept,64,existence,18,66,36.8
+right(s),U.S. State Dept,65,activists,6,6,36.48
+right(s),U.S. State Dept,66,men,20,83,36.11
+right(s),U.S. State Dept,67,worker,23,113,34.47
+right(s),U.S. State Dept,68,social,29,174,33.73
+right(s),U.S. State Dept,69,repeatedly,15,53,31.77
+right(s),U.S. State Dept,70,systematic,14,47,31.1
+right(s),U.S. State Dept,71,child,27,164,30.88
+right(s),U.S. State Dept,72,permit,12,35,30.21
+right(s),U.S. State Dept,73,upon,18,81,29.8
+right(s),U.S. State Dept,74,practice,29,190,29.74
+right(s),U.S. State Dept,75,alleged,15,59,28.61
+right(s),U.S. State Dept,76,constitution,36,277,28.48
+right(s),U.S. State Dept,77,collectively,12,40,26.83
+right(s),U.S. State Dept,78,rest,20,109,26.41
+right(s),U.S. State Dept,79,commission,12,42,25.64
+right(s),U.S. State Dept,80,price,6,9,25.32
+right(s),U.S. State Dept,81,vitit,5,6,25.09
+right(s),U.S. State Dept,82,organizations,30,224,25.0
+right(s),U.S. State Dept,83,implementation,9,24,24.43
+right(s),U.S. State Dept,84,marzuki,4,4,24.32
+right(s),U.S. State Dept,85,obtaining,4,4,24.32
+right(s),U.S. State Dept,86,accused,20,118,23.8
+right(s),U.S. State Dept,87,societal,16,80,23.49
+right(s),U.S. State Dept,88,regional,7,15,22.61
+right(s),U.S. State Dept,89,furthermore,5,7,22.22
+right(s),U.S. State Dept,90,attempt,17,94,22.04
+right(s),U.S. State Dept,91,legal,15,75,22.02
+right(s),U.S. State Dept,92,denied,17,95,21.74
+right(s),U.S. State Dept,93,white,24,171,21.61
+right(s),U.S. State Dept,94,studies,7,16,21.51
+right(s),U.S. State Dept,95,designated,11,43,21.11
+right(s),U.S. State Dept,96,outside,20,132,20.29
+right(s),U.S. State Dept,97,acknowledged,5,8,20.11
+right(s),U.S. State Dept,98,engaged,11,46,19.7
+right(s),U.S. State Dept,99,disabilities,30,262,18.68
+right(s),U.S. State Dept,100,democracy,5,9,18.43
+right(s),U.S. State Dept,101,judgments,5,9,18.43
+right(s),U.S. State Dept,102,united,10,41,18.28
+right(s),U.S. State Dept,103,illegitimate,3,3,18.24
+right(s),U.S. State Dept,104,alien,3,3,18.24
+right(s),U.S. State Dept,105,prohibiting,3,3,18.24
+right(s),U.S. State Dept,106,affords,3,3,18.24
+right(s),U.S. State Dept,107,investigator,3,3,18.24
+right(s),U.S. State Dept,108,contrary,3,3,18.24
+right(s),U.S. State Dept,109,harassed,6,15,17.17
+right(s),U.S. State Dept,110,respected,8,28,17.1
+right(s),U.S. State Dept,111,equaldex,4,6,16.88
+right(s),U.S. State Dept,112,emphasized,7,22,16.51
+right(s),U.S. State Dept,113,noted,24,205,15.63
+right(s),U.S. State Dept,114,choose,7,24,15.25
+right(s),U.S. State Dept,115,articles,4,7,15.05
+right(s),U.S. State Dept,116,international,39,421,14.73
+right(s),U.S. State Dept,117,regarding,17,125,14.54
+right(s),U.S. State Dept,118,aids,5,13,13.86
+right(s),U.S. State Dept,119,none,3,4,13.84
+right(s),U.S. State Dept,120,fear,3,4,13.84
+right(s),U.S. State Dept,121,serious,14,95,13.62
+right(s),U.S. State Dept,122,observers,7,27,13.62
+right(s),U.S. State Dept,123,allegations,7,27,13.62
+right(s),U.S. State Dept,124,collective,12,74,13.44
+right(s),U.S. State Dept,125,arbitrary,19,156,13.36
+right(s),U.S. State Dept,126,groups,15,109,13.08
+right(s),U.S. State Dept,127,unjust,5,14,13.03
+right(s),U.S. State Dept,128,labored,5,14,13.03
+right(s),U.S. State Dept,129,occurred,12,76,12.93
+right(s),U.S. State Dept,130,paper,20,172,12.85
+right(s),U.S. State Dept,131,decisions,7,29,12.66
+right(s),U.S. State Dept,132,prisons,14,101,12.35
+right(s),U.S. State Dept,133,suffered,7,31,11.79
+right(s),U.S. State Dept,134,form,8,40,11.74
+right(s),U.S. State Dept,135,morals,3,5,11.71
+right(s),U.S. State Dept,136,observer,3,5,11.71
+right(s),U.S. State Dept,137,hiv,5,16,11.6
+right(s),U.S. State Dept,138,throughout,4,10,11.45
+right(s),U.S. State Dept,139,employers,7,33,11.0
+right(s),U.K. Foreign Off.,1,human,391,395,1442.58
+right(s),U.K. Foreign Off.,2,violations,60,66,189.76
+right(s),U.K. Foreign Off.,3,situation,55,65,156.45
+right(s),U.K. Foreign Off.,4,issues,32,45,71.72
+right(s),U.K. Foreign Off.,5,council,25,38,50.4
+right(s),U.K. Foreign Off.,6,defenders,10,10,38.0
+right(s),U.K. Foreign Off.,7,record,15,21,33.82
+right(s),U.K. Foreign Off.,8,records,7,7,26.6
+right(s),U.K. Foreign Off.,9,multilateral,11,16,23.55
+right(s),U.K. Foreign Off.,10,abuses,12,20,21.28
+right(s),U.K. Foreign Off.,11,key,8,10,21.04
+right(s),U.K. Foreign Off.,12,avoid,5,5,19.0
+right(s),U.K. Foreign Off.,13,tom,5,5,19.0
+right(s),U.K. Foreign Off.,14,child,11,19,18.53
+right(s),U.K. Foreign Off.,15,worst,7,9,17.72
+right(s),U.K. Foreign Off.,16,commissioner,7,9,17.72
+right(s),U.K. Foreign Off.,17,relevant,6,7,17.39
+right(s),U.K. Foreign Off.,18,regarding,6,7,17.39
+right(s),U.K. Foreign Off.,19,covenant,6,7,17.39
+right(s),U.K. Foreign Off.,20,improvement,10,17,17.24
+right(s),U.K. Foreign Off.,21,raise,15,34,16.5
+right(s),U.K. Foreign Off.,22,holders,4,4,15.2
+right(s),U.K. Foreign Off.,23,respect,4,4,15.2
+right(s),U.K. Foreign Off.,24,compile,4,4,15.2
+right(s),U.K. Foreign Off.,25,equal,4,4,15.2
+right(s),U.K. Foreign Off.,26,dire,4,4,15.2
+right(s),U.K. Foreign Off.,27,allegations,6,8,14.45
+right(s),U.K. Foreign Off.,28,responsibilities,5,6,13.92
+right(s),U.K. Foreign Off.,29,extent,5,6,13.92
+right(s),U.K. Foreign Off.,30,discussed,5,6,13.92
+right(s),U.K. Foreign Off.,31,disability,7,11,13.48
+right(s),U.K. Foreign Off.,32,resolutions,12,27,13.37
+right(s),U.K. Foreign Off.,33,independent,12,27,13.37
+right(s),U.K. Foreign Off.,34,deny,8,14,13.23
+right(s),U.K. Foreign Off.,35,children,16,43,12.79
+right(s),U.K. Foreign Off.,36,treaties,6,9,12.32
+right(s),U.K. Foreign Off.,37,convention,11,25,12.04
+right(s),U.K. Foreign Off.,38,actors,3,3,11.4
+right(s),U.K. Foreign Off.,39,formal,5,7,11.27
+right(s),U.K. Foreign Off.,40,social,9,19,11.16
+right(s),U.K. Foreign Off.,41,high,9,19,11.16
+right(s),Amnesty Intl,1,human,92,96,493.72
+right(s),Amnesty Intl,2,situation,24,26,123.48
+right(s),Amnesty Intl,3,violations,16,25,59.96
+right(s),Amnesty Intl,4,record,10,10,57.23
+right(s),Amnesty Intl,5,monitors,8,13,29.05
+right(s),Amnesty Intl,6,gross,5,5,28.61
+right(s),Amnesty Intl,7,cultural,5,5,28.61
+right(s),Amnesty Intl,8,rapporteur,10,22,28.33
+right(s),Amnesty Intl,9,widespread,10,26,24.47
+right(s),Amnesty Intl,10,including,19,94,22.94
+right(s),Amnesty Intl,11,migrant,4,4,22.89
+right(s),Amnesty Intl,12,independent,10,29,22.1
+right(s),Amnesty Intl,13,freedom,15,67,20.71
+right(s),Amnesty Intl,14,social,5,7,20.47
+right(s),Amnesty Intl,15,exercising,4,5,18.01
+right(s),Amnesty Intl,16,trade,3,3,17.17
+right(s),Amnesty Intl,17,expression,10,38,16.73
+right(s),Amnesty Intl,18,child,4,6,15.49
+right(s),Amnesty Intl,19,special,8,28,14.64
+right(s),Amnesty Intl,20,extrajudicial,4,8,12.27
+right(s),Amnesty Intl,21,commission,5,13,12.23
+right(s),Amnesty Intl,22,restrictions,7,28,11.04
+right(s),Freedom House,1,human,85,88,556.87
+right(s),Freedom House,2,violations,26,31,151.22
+right(s),Freedom House,3,liberties,15,25,69.86
+right(s),Freedom House,4,civil,15,30,62.25
+right(s),Freedom House,5,associational,9,9,61.71
+right(s),Freedom House,6,organizational,9,9,61.71
+right(s),Freedom House,7,electoral,15,31,60.97
+right(s),Freedom House,8,groups,13,24,56.76
+right(s),Freedom House,9,individual,12,23,51.17
+right(s),Freedom House,10,political,30,200,47.83
+right(s),Freedom House,11,process,13,32,47.16
+right(s),Freedom House,12,rapporteur,7,8,42.04
+right(s),Freedom House,13,torture,14,48,40.29
+right(s),Freedom House,14,condemned,8,13,37.86
+right(s),Freedom House,15,different,6,7,35.47
+right(s),Freedom House,16,governance,5,5,34.28
+right(s),Freedom House,17,autonomy,9,21,33.82
+right(s),Freedom House,18,widespread,11,36,32.76
+right(s),Freedom House,19,documented,5,6,28.94
+right(s),Freedom House,20,able,5,6,28.94
+right(s),Freedom House,21,severe,12,55,27.41
+right(s),Freedom House,22,organize,6,11,26.31
+right(s),Freedom House,23,property,6,11,26.31
+right(s),Freedom House,24,personal,9,34,24.06
+right(s),Freedom House,25,inquiry,4,5,22.49
+right(s),Freedom House,26,full,6,15,21.54
+right(s),Freedom House,27,special,7,22,21.47
+right(s),Freedom House,28,basic,5,10,20.75
+right(s),Freedom House,29,disability,3,3,20.57
+right(s),Freedom House,30,report,7,25,19.54
+right(s),Freedom House,31,engaged,5,13,17.49
+right(s),Freedom House,32,related,5,13,17.49
+right(s),Freedom House,33,own,6,21,17.0
+right(s),Freedom House,34,nonexistent,4,8,16.6
+right(s),Freedom House,35,situation,4,8,16.6
+right(s),Freedom House,36,historically,3,4,16.14
+right(s),Freedom House,37,visited,3,4,16.14
+right(s),Freedom House,38,include,5,15,15.85
+right(s),Freedom House,39,business,5,16,15.14
+right(s),Freedom House,40,matters,4,11,13.47
+right(s),Freedom House,41,individuals,7,39,13.4
+right(s),Freedom House,42,department,5,19,13.31
+right(s),Freedom House,43,exercise,5,20,12.78
+right(s),Freedom House,44,still,5,21,12.29
+right(s),Freedom House,45,council,5,22,11.82
+right(s),Freedom House,46,including,12,120,11.39
+right(s),Freedom House,47,public,8,61,10.95
+North Korean(s),U.S. State Dept,1,database,20,22,144.19
+North Korean(s),U.S. State Dept,2,employed,22,33,131.69
+North Korean(s),U.S. State Dept,3,workers,60,488,125.59
+North Korean(s),U.S. State Dept,4,agreement,14,20,86.07
+North Korean(s),U.S. State Dept,5,thousand,13,22,72.97
+North Korean(s),U.S. State Dept,6,center,20,75,72.7
+North Korean(s),U.S. State Dept,7,human,52,641,71.84
+North Korean(s),U.S. State Dept,8,kic,19,95,57.56
+North Korean(s),U.S. State Dept,9,staple,8,10,53.08
+North Korean(s),U.S. State Dept,10,converted,8,10,53.08
+North Korean(s),U.S. State Dept,11,china,32,335,52.82
+North Korean(s),U.S. State Dept,12,russia,15,62,51.38
+North Korean(s),U.S. State Dept,13,paid,18,100,50.72
+North Korean(s),U.S. State Dept,14,salaries,11,28,49.78
+North Korean(s),U.S. State Dept,15,firms,14,65,44.54
+North Korean(s),U.S. State Dept,16,arrangements,8,16,41.14
+North Korean(s),U.S. State Dept,17,relatively,5,6,34.01
+North Korean(s),U.S. State Dept,18,number,18,170,32.89
+North Korean(s),U.S. State Dept,19,inter,7,17,32.49
+North Korean(s),U.S. State Dept,20,goods,8,25,32.33
+North Korean(s),U.S. State Dept,21,working,18,176,31.81
+North Korean(s),U.S. State Dept,22,abroad,12,77,30.43
+North Korean(s),U.S. State Dept,23,vladivostok,5,8,28.91
+North Korean(s),U.S. State Dept,24,substantial,6,14,28.45
+North Korean(s),U.S. State Dept,25,agents,9,43,28.1
+North Korean(s),U.S. State Dept,26,alliance,6,15,27.42
+North Korean(s),U.S. State Dept,27,deception,6,16,26.48
+North Korean(s),U.S. State Dept,28,northeastern,6,17,25.61
+North Korean(s),U.S. State Dept,29,authorities,23,343,25.02
+North Korean(s),U.S. State Dept,30,withheld,7,27,25.02
+North Korean(s),U.S. State Dept,31,seeker,3,3,23.63
+North Korean(s),U.S. State Dept,32,hundred,3,3,23.63
+North Korean(s),U.S. State Dept,33,delegate,3,3,23.63
+North Korean(s),U.S. State Dept,34,numbers,6,20,23.37
+North Korean(s),U.S. State Dept,35,overseas,9,57,23.05
+North Korean(s),U.S. State Dept,36,approximately,14,147,23.04
+North Korean(s),U.S. State Dept,37,alleged,9,59,22.45
+North Korean(s),U.S. State Dept,38,promised,5,13,22.37
+North Korean(s),U.S. State Dept,39,behalf,4,7,22.06
+North Korean(s),U.S. State Dept,40,assisting,4,7,22.06
+North Korean(s),U.S. State Dept,41,won,9,61,21.88
+North Korean(s),U.S. State Dept,42,vulnerable,6,24,20.97
+North Korean(s),U.S. State Dept,43,managers,5,17,19.26
+North Korean(s),U.S. State Dept,44,rapporteur,10,94,18.36
+North Korean(s),U.S. State Dept,45,repatriated,11,117,17.86
+North Korean(s),U.S. State Dept,46,defected,5,20,17.48
+North Korean(s),U.S. State Dept,47,accounts,7,47,17.15
+North Korean(s),U.S. State Dept,48,crossed,8,67,16.32
+North Korean(s),U.S. State Dept,49,committee,11,130,15.95
+North Korean(s),U.S. State Dept,50,defectors,22,426,15.94
+North Korean(s),U.S. State Dept,51,acknowledging,3,6,15.43
+North Korean(s),U.S. State Dept,52,federation,6,39,15.07
+North Korean(s),U.S. State Dept,53,ngo,19,352,14.87
+North Korean(s),U.S. State Dept,54,several,12,166,14.41
+North Korean(s),U.S. State Dept,55,worth,3,7,14.22
+North Korean(s),U.S. State Dept,56,humanity,3,7,14.22
+North Korean(s),U.S. State Dept,57,documentation,3,7,14.22
+North Korean(s),U.S. State Dept,58,side,3,7,14.22
+North Korean(s),U.S. State Dept,59,defector,11,146,13.91
+North Korean(s),U.S. State Dept,60,followed,3,8,13.24
+North Korean(s),U.S. State Dept,61,urban,3,8,13.24
+North Korean(s),U.S. State Dept,62,kidnapped,5,31,13.01
+North Korean(s),U.S. State Dept,63,suffered,5,31,13.01
+North Korean(s),U.S. State Dept,64,special,13,210,12.63
+North Korean(s),U.S. State Dept,65,contact,6,50,12.3
+North Korean(s),U.S. State Dept,66,escaped,5,34,12.13
+North Korean(s),U.S. State Dept,67,operations,4,20,12.12
+North Korean(s),U.S. State Dept,68,vast,3,10,11.69
+North Korean(s),U.S. State Dept,69,border,18,373,11.5
+North Korean(s),U.S. State Dept,70,increasing,4,22,11.35
+North Korean(s),U.S. State Dept,71,white,11,171,11.29
+North Korean(s),U.S. State Dept,72,forcible,3,11,11.05
+North Korean(s),U.S. State Dept,73,girls,7,77,10.97
+North Korean(s),U.K. Foreign Off.,1,positions,4,4,29.21
+North Korean(s),U.K. Foreign Off.,2,genuine,4,4,29.21
+North Korean(s),U.K. Foreign Off.,3,northern,4,4,29.21
+North Korean(s),U.K. Foreign Off.,4,responsible,6,11,28.92
+North Korean(s),U.K. Foreign Off.,5,divides,4,5,24.26
+North Korean(s),U.K. Foreign Off.,6,comes,4,5,24.26
+North Korean(s),U.K. Foreign Off.,7,obtain,4,5,24.26
+North Korean(s),U.K. Foreign Off.,8,arrest,4,5,24.26
+North Korean(s),U.K. Foreign Off.,9,told,4,6,21.68
+North Korean(s),U.K. Foreign Off.,10,stand,4,6,21.68
+North Korean(s),U.K. Foreign Off.,11,refugees,7,27,21.27
+North Korean(s),U.K. Foreign Off.,12,ready,4,7,19.81
+North Korean(s),U.K. Foreign Off.,13,around,4,7,19.81
+North Korean(s),U.K. Foreign Off.,14,society,5,14,18.74
+North Korean(s),U.K. Foreign Off.,15,numbers,4,10,16.07
+North Korean(s),U.K. Foreign Off.,16,defectors,6,29,15.46
+North Korean(s),U.K. Foreign Off.,17,groups,5,19,15.35
+North Korean(s),U.K. Foreign Off.,18,find,3,5,15.28
+North Korean(s),U.K. Foreign Off.,19,way,3,6,13.75
+North Korean(s),U.K. Foreign Off.,20,large,3,7,12.56
+North Korean(s),U.K. Foreign Off.,21,required,3,7,12.56
+North Korean(s),U.K. Foreign Off.,22,prostitution,3,7,12.56
+North Korean(s),U.K. Foreign Off.,23,live,3,8,11.59
+North Korean(s),U.K. Foreign Off.,24,marriage,3,8,11.59
+North Korean(s),U.K. Foreign Off.,25,cross,3,8,11.59
+North Korean(s),U.K. Foreign Off.,26,subject,4,18,10.88
+North Korean(s),Amnesty Intl,1,china,21,96,24.84
+North Korean(s),Amnesty Intl,2,authorities,21,99,23.78
+North Korean(s),Amnesty Intl,3,deductions,4,4,22.07
+North Korean(s),Amnesty Intl,4,lived,6,9,22.05
+North Korean(s),Amnesty Intl,5,agents,6,10,20.18
+North Korean(s),Amnesty Intl,6,asylum,6,11,18.61
+North Korean(s),Amnesty Intl,7,thousands,8,21,17.94
+North Korean(s),Amnesty Intl,8,asia,3,3,16.56
+North Korean(s),Amnesty Intl,9,hundreds,6,13,16.08
+North Korean(s),Amnesty Intl,10,seekers,4,6,14.7
+North Korean(s),Amnesty Intl,11,close,5,10,14.38
+North Korean(s),Amnesty Intl,12,left,7,24,11.88
+North Korean(s),Amnesty Intl,13,forcibly,9,38,11.86
+North Korean(s),Amnesty Intl,14,fled,4,8,11.51
+North Korean(s),Amnesty Intl,15,travel,4,8,11.51
+North Korean(s),Freedom House,1,crossed,16,16,101.72
+North Korean(s),Freedom House,2,tens,17,23,82.19
+North Korean(s),Freedom House,3,provided,13,18,61.81
+North Korean(s),Freedom House,4,field,12,15,61.54
+North Korean(s),Freedom House,5,escaped,10,11,56.96
+North Korean(s),Freedom House,6,near,12,17,56.12
+North Korean(s),Freedom House,7,thousands,17,41,54.49
+North Korean(s),Freedom House,8,recently,14,28,51.38
+North Korean(s),Freedom House,9,fled,8,9,44.67
+North Korean(s),Freedom House,10,permitted,9,13,41.51
+North Korean(s),Freedom House,11,study,9,13,41.51
+North Korean(s),Freedom House,12,contracting,6,6,38.15
+North Korean(s),Freedom House,13,arrangements,6,6,38.15
+North Korean(s),Freedom House,14,workplace,5,5,31.79
+North Korean(s),Freedom House,15,affect,5,5,31.79
+North Korean(s),Freedom House,16,china,19,99,30.78
+North Korean(s),Freedom House,17,sent,7,11,30.42
+North Korean(s),Freedom House,18,industries,7,12,28.63
+North Korean(s),Freedom House,19,live,8,18,26.98
+North Korean(s),Freedom House,20,insurgencies,5,6,26.47
+North Korean(s),Freedom House,21,documented,5,6,26.47
+North Korean(s),Freedom House,22,especially,6,10,25.03
+North Korean(s),Freedom House,23,illegal,11,43,23.75
+North Korean(s),Freedom House,24,authorities,11,43,23.75
+North Korean(s),Freedom House,25,foreigners,9,30,22.35
+North Korean(s),Freedom House,26,pyongyang,15,86,21.8
+North Korean(s),Freedom House,27,abroad,7,18,21.38
+North Korean(s),Freedom House,28,governments,4,5,20.51
+North Korean(s),Freedom House,29,grant,4,5,20.51
+North Korean(s),Freedom House,30,practicing,4,5,20.51
+North Korean(s),Freedom House,31,living,5,9,19.76
+North Korean(s),Freedom House,32,breaking,3,3,19.07
+North Korean(s),Freedom House,33,escapees,3,3,19.07
+North Korean(s),Freedom House,34,ensnared,3,3,19.07
+North Korean(s),Freedom House,35,include,6,15,18.72
+North Korean(s),Freedom House,36,ordinary,6,15,18.72
+North Korean(s),Freedom House,37,workers,9,37,18.55
+North Korean(s),Freedom House,38,women,15,98,18.54
+North Korean(s),Freedom House,39,basic,5,10,18.35
+North Korean(s),Freedom House,40,shipments,4,6,17.96
+North Korean(s),Freedom House,41,growing,6,19,15.55
+North Korean(s),Freedom House,42,measures,5,13,15.15
+North Korean(s),Freedom House,43,participate,3,4,14.66
+North Korean(s),Freedom House,44,denies,5,15,13.54
+North Korean(s),Freedom House,45,constraints,3,5,12.51
+North Korean(s),Freedom House,46,target,3,5,12.51
+North Korean(s),Freedom House,47,although,10,67,11.96
+North Korean(s),Freedom House,48,search,4,11,11.61
+North Korean(s),Freedom House,49,illicit,4,11,11.61
+North Korean(s),Freedom House,50,caught,4,11,11.61
